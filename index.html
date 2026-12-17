@@ -1,39 +1,24 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<title>Electric Wallpaper</title>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Electric Wallpaper</title>
 <style>
-  :root { --bg:#e4e4e4; --cycle:21s; --step:3s; }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html, body { width:100%; height:100%; overflow:hidden; background:var(--bg); cursor:none; }
-  .stage { position:fixed; inset:0; display:grid; place-items:center; }
-  .scene { position:relative; width:min(78vw, 44.3vh); aspect-ratio:493 / 690; }
-  .bolt { position:absolute; transform-origin:center; will-change:transform, filter;
-           animation:swell var(--cycle) cubic-bezier(.45,0,.25,1) infinite;
-           animation-delay:calc(var(--i) * var(--step)); }
-  /* one bolt at a time grows slowly, glows, then settles back; the loop repeats forever */
-  @keyframes swell {
-    0%   { transform:scale(1);    filter:brightness(1)    drop-shadow(0 0 0 rgba(255,40,60,0)); }
-    7%   { transform:scale(1.28); filter:brightness(1.35) drop-shadow(0 0 18px rgba(255,40,60,.95)) drop-shadow(0 0 40px rgba(40,70,255,.7)); }
-    14%  { transform:scale(1);    filter:brightness(1)    drop-shadow(0 0 0 rgba(255,40,60,0)); }
-    100% { transform:scale(1);    filter:brightness(1)    drop-shadow(0 0 0 rgba(255,40,60,0)); }
-  }
-  @media (prefers-reduced-motion: reduce) { .bolt { animation:none; } }
-</style>
-</head>
-<body>
-  <div class="stage">
-    <div class="scene">
-    <img class="bolt" src="bolts/bolt1.png" alt="" style="left:54.15822%;top:0%;width:27.99189%;height:42.89855%;--i:0">
-    <img class="bolt" src="bolts/bolt2.png" alt="" style="left:89.65517%;top:21.88406%;width:10.34483%;height:18.69565%;--i:1">
-    <img class="bolt" src="bolts/bolt3.png" alt="" style="left:0%;top:28.55072%;width:66.53144%;height:30.86957%;--i:2">
-    <img class="bolt" src="bolts/bolt4.png" alt="" style="left:54.15822%;top:30.86957%;width:16.02434%;height:19.56522%;--i:3">
-    <img class="bolt" src="bolts/bolt5.png" alt="" style="left:28.80325%;top:58.55072%;width:28.80325%;height:12.31884%;--i:4">
-    <img class="bolt" src="bolts/bolt6.png" alt="" style="left:8.11359%;top:71.44928%;width:55.37525%;height:14.78261%;--i:5">
-    <img class="bolt" src="bolts/bolt7.png" alt="" style="left:36.10548%;top:89.27536%;width:31.643%;height:10.72464%;--i:6">
-    </div>
-  </div>
-</body>
-</html>
+* { box-sizing:border-box }
+html,body { margin:0; width:100%; height:100%; overflow:hidden; background:white; cursor:none }
+.panel { position:absolute; inset:0; width:100%; height:100% }
+.fan { width:min(35vw,62vh); position:absolute; left:48.5%; top:39%; transform:translate(-50%,-50%); overflow:visible }
+.bolt { transform-box:fill-box; transform-origin:50% 70%; animation:surge 11.2s cubic-bezier(.42,0,.24,1) infinite; animation-delay:var(--delay) }
+@keyframes surge {
+  0%, 27%, 100% { transform:translateY(0) rotate(0deg) scale(1); filter:drop-shadow(0 0 0 transparent) drop-shadow(0 0 0 transparent) }
+  10% { transform:translateY(-5px) rotate(var(--tilt)) scale(1.17); filter:drop-shadow(-2px 0 4px #ff164d99) drop-shadow(3px 2px 7px #294dff80) }
+}
+@media (max-aspect-ratio:1/1) { .fan { width:72vw; top:46%; left:50% } }
+@media (prefers-reduced-motion:reduce) { .bolt { animation:none } }
+</style></head><body>
+<svg class="panel" viewBox="0 0 640 360" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,83 209,0 594,0 640,116 640,215 279,360 47,360 0,239" fill="#e4e4e4"/></svg>
+<svg class="fan" viewBox="0 0 668 465" role="img" aria-label="Seven scarlet and cobalt lightning bolts fanning outward"><g class="bolt" style="--delay:-11.2s;--tilt:-7deg"><clipPath id="cut0"><polygon points="24,332 46,374 38,329 57,373 69,365 78,391 85,380 114,433 87,406 102,437 78,409 73,402 68,414 55,390 42,404 32,379"/></clipPath><polygon points="24,332 46,374 38,329 57,373 69,365 78,391 85,380 114,433 87,406 102,437 78,409 73,402 68,414 55,390 42,404 32,379" fill="#fb133d" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><g clip-path="url(#cut0)" fill="#193df5"><polygon points="24,332 48,384 58,373 68,394 73,384 83,401 102,437 77,408 70,415 55,391 42,404 32,379"/></g></g>
+<g class="bolt" style="--delay:-9.6s;--tilt:-5deg"><clipPath id="cut1"><polygon points="117,160 126,156 110,239 151,246 157,251 145,301 183,303 189,307 166,399 162,400 161,379 152,405 152,325 115,320 112,315 119,267 81,263 76,255 96,188"/></clipPath><polygon points="117,160 126,156 110,239 151,246 157,251 145,301 183,303 189,307 166,399 162,400 161,379 152,405 152,325 115,320 112,315 119,267 81,263 76,255 96,188" fill="#fb133d" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><g clip-path="url(#cut1)" fill="#193df5"><polygon points="126,155 110,239 158,246 146,301 190,303 164,402 161,379 176,310 134,308 145,255 97,247 102,217"/></g></g>
+<g class="bolt" style="--delay:-8.0s;--tilt:-3deg"><clipPath id="cut2"><polygon points="201,263 221,218 229,213 226,232 240,210 228,254 246,248 253,254 239,289 253,285 257,291 240,337 236,337 241,307 225,344 225,334 233,307 213,311 211,305 225,267 207,274"/></clipPath><polygon points="201,263 221,218 229,213 226,232 240,210 228,254 246,248 253,254 239,289 253,285 257,291 240,337 236,337 241,307 225,344 225,334 233,307 213,311 211,305 225,267 207,274" fill="#fb133d" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><g clip-path="url(#cut2)" fill="#193df5"><polygon points="201,263 222,216 230,214 216,259 238,252 241,258 228,293 242,289 247,294 227,343 224,340 233,307 212,312 211,305 225,267 206,274"/></g></g>
+<g class="bolt" style="--delay:-6.4s;--tilt:0deg"><clipPath id="cut3"><polygon points="271,166 351,30 357,23 354,39 367,18 370,20 316,141 365,145 370,148 336,224 377,222 381,226 315,346 314,339 321,320 303,351 305,337 330,256 293,249 289,245 291,236 320,168 275,174 270,172"/></clipPath><polygon points="271,166 351,30 357,23 354,39 367,18 370,20 316,141 365,145 370,148 336,224 377,222 381,226 315,346 314,339 321,320 303,351 305,337 330,256 293,249 289,245 291,236 320,168 275,174 270,172" fill="#fb133d" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><g clip-path="url(#cut3)" fill="#193df5"><polygon points="370,18 316,141 370,145 371,148 336,224 381,221 382,226 314,348 319,327 368,230 323,232 356,153 305,149"/></g></g>
+<g class="bolt" style="--delay:-4.8s;--tilt:3deg"><clipPath id="cut4"><polygon points="396,277 414,267 454,255 454,260 428,273 435,280 435,287 414,298 426,311 424,316 365,344 366,338 390,320 397,316 385,304 385,299 409,289"/></clipPath><polygon points="396,277 414,267 454,255 454,260 428,273 435,280 435,287 414,298 426,311 424,316 365,344 366,338 390,320 397,316 385,304 385,299 409,289" fill="#fb133d" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><g clip-path="url(#cut4)" fill="#193df5"><polygon points="396,277 432,262 443,260 435,268 416,279 425,287 408,296 401,300 413,315 364,344 367,335 396,315 384,303 385,298 407,289"/></g></g>
+<g class="bolt" style="--delay:-3.2s;--tilt:5deg"><clipPath id="cut5"><polygon points="497,232 637,177 641,179 635,186 540,248 558,287 555,292 511,307 531,339 528,344 428,375 430,369 487,335 472,304 472,296 519,276 497,241"/></clipPath><polygon points="497,232 637,177 641,179 635,186 540,248 558,287 555,292 511,307 531,339 528,344 428,375 430,369 487,335 472,304 472,296 519,276 497,241" fill="#fb133d" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><g clip-path="url(#cut5)" fill="#193df5"><polygon points="641,176 636,186 540,248 559,290 546,295 527,251 529,247 563,225 616,191 627,183"/><polygon points="498,309 513,305 534,342 518,348"/></g></g>
+<g class="bolt" style="--delay:-1.6s;--tilt:7deg"><clipPath id="cut6"><polygon points="469,438 492,431 495,432 493,417 500,414 506,415 506,411 519,410 520,404 530,403 537,398 572,399 578,404 544,415 551,430 546,435 539,433 534,439 522,435 523,441 515,443 511,440 511,444 505,447 470,443"/></clipPath><polygon points="469,438 492,431 495,432 493,417 500,414 506,415 506,411 519,410 520,404 530,403 537,398 572,399 578,404 544,415 551,430 546,435 539,433 534,439 522,435 523,441 515,443 511,440 511,444 505,447 470,443" fill="#fb133d" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><g clip-path="url(#cut6)" fill="#193df5"><polygon points="468,439 492,431 496,434 493,417 501,415 515,421 506,412 520,410 520,405 532,402 571,405 558,411 532,413 540,434 536,438 526,435 519,429 523,440 518,442 505,426 512,443 505,447 470,443"/></g></g></svg>
+</body></html>

@@ -1,19 +1,11 @@
 # Electric Wallpaper
 
-Animated laptop wallpaper: seven red/blue lightning bolts take turns swelling and glowing slowly, then settling back. Loops forever.
+Seven hand-traced red and blue lightning bolts pulse across a tilted gray panel. The standalone HTML contains all the artwork and works offline.
 
-## Use it as your real wallpaper
+## Windows with Lively
 
-**Windows (recommended): Lively Wallpaper (free)**
-1. Install Lively from the Microsoft Store.
-2. Drag this folder (or `index.html`) into Lively, or Add Wallpaper, Browse, pick `index.html`.
-3. Click it to set it. It fits any screen size automatically.
+Download `index.html` using GitHub’s Download raw file button. Save it in its own folder, then open Lively and choose **Add Wallpaper → Browse**. Select the downloaded HTML and click the Electric Wallpaper tile. Keep the HTML in that folder. If you downloaded the whole repository, copy just the HTML into a fresh folder before importing it.
 
-**macOS:** use the free app Plash, set its URL to the local `index.html` file.
+## Preview
 
-## Quick preview or fullscreen app
-- Preview: double-click `index.html` and press F11.
-- Fullscreen app: `npm install` then `npm start` (Esc quits).
-
-## Tweak it
-In `index.html`, change `--cycle` (total loop length) and `--step` (gap between bolts) at the top of the CSS. Bigger `scale(1.28)` means a bigger swell.
+Open `index.html` in a browser, or run `npm install` and `npm start` for the Electron version. The animation follows the system’s reduced-motion preference.
