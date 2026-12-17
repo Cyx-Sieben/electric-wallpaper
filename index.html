@@ -3,7 +3,6 @@
 <style>
 * { box-sizing:border-box }
 html,body { margin:0; width:100%; height:100%; overflow:hidden; background:white; cursor:none }
-.panel { position:absolute; inset:0; width:100%; height:100% }
 .fan { width:min(35vw,62vh); position:absolute; left:48.5%; top:39%; transform:translate(-50%,-50%); overflow:visible }
 .bolt { transform-box:fill-box; transform-origin:50% 70%; animation:surge 11.2s cubic-bezier(.42,0,.24,1) infinite; animation-delay:var(--delay) }
 @keyframes surge {
@@ -13,7 +12,6 @@ html,body { margin:0; width:100%; height:100%; overflow:hidden; background:white
 @media (max-aspect-ratio:1/1) { .fan { width:72vw; top:46%; left:50% } }
 @media (prefers-reduced-motion:reduce) { .bolt { animation:none } }
 </style></head><body>
-<svg class="panel" viewBox="0 0 640 360" preserveAspectRatio="none" aria-hidden="true"><polygon points="0,83 209,0 594,0 640,116 640,215 279,360 47,360 0,239" fill="#e4e4e4"/></svg>
 <svg class="fan" viewBox="0 0 668 465" role="img" aria-label="Seven scarlet and cobalt lightning bolts fanning outward"><g class="bolt" style="--delay:-11.2s;--tilt:-7deg"><clipPath id="cut0"><polygon points="24,332 46,374 38,329 57,373 69,365 78,391 85,380 114,433 87,406 102,437 78,409 73,402 68,414 55,390 42,404 32,379"/></clipPath><polygon points="24,332 46,374 38,329 57,373 69,365 78,391 85,380 114,433 87,406 102,437 78,409 73,402 68,414 55,390 42,404 32,379" fill="#fb133d" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><g clip-path="url(#cut0)" fill="#193df5"><polygon points="24,332 48,384 58,373 68,394 73,384 83,401 102,437 77,408 70,415 55,391 42,404 32,379"/></g></g>
 <g class="bolt" style="--delay:-9.6s;--tilt:-5deg"><clipPath id="cut1"><polygon points="117,160 126,156 110,239 151,246 157,251 145,301 183,303 189,307 166,399 162,400 161,379 152,405 152,325 115,320 112,315 119,267 81,263 76,255 96,188"/></clipPath><polygon points="117,160 126,156 110,239 151,246 157,251 145,301 183,303 189,307 166,399 162,400 161,379 152,405 152,325 115,320 112,315 119,267 81,263 76,255 96,188" fill="#fb133d" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><g clip-path="url(#cut1)" fill="#193df5"><polygon points="126,155 110,239 158,246 146,301 190,303 164,402 161,379 176,310 134,308 145,255 97,247 102,217"/></g></g>
 <g class="bolt" style="--delay:-8.0s;--tilt:-3deg"><clipPath id="cut2"><polygon points="201,263 221,218 229,213 226,232 240,210 228,254 246,248 253,254 239,289 253,285 257,291 240,337 236,337 241,307 225,344 225,334 233,307 213,311 211,305 225,267 207,274"/></clipPath><polygon points="201,263 221,218 229,213 226,232 240,210 228,254 246,248 253,254 239,289 253,285 257,291 240,337 236,337 241,307 225,344 225,334 233,307 213,311 211,305 225,267 207,274" fill="#fb133d" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><g clip-path="url(#cut2)" fill="#193df5"><polygon points="201,263 222,216 230,214 216,259 238,252 241,258 228,293 242,289 247,294 227,343 224,340 233,307 212,312 211,305 225,267 206,274"/></g></g>

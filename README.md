@@ -1,6 +1,6 @@
 # Electric Wallpaper
 
-Seven hand-traced red and blue lightning bolts pulse across a tilted gray panel. The standalone HTML contains all the artwork and works offline.
+Seven hand-traced red and blue lightning bolts pulse on a pure white background. The standalone HTML contains all the artwork and works offline.
 
 ## Windows with Lively
 
