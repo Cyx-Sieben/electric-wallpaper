@@ -1,0 +1,13 @@
+{
+  "name": "electric-wallpaper",
+  "version": "1.0.0",
+  "description": "Animated lightning wallpaper",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}

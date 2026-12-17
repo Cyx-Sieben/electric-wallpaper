@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Electric Wallpaper</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  :root { --bg:#e4e4e4; --cycle:21s; --step:3s; }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  html, body { width:100%; height:100%; overflow:hidden; background:var(--bg); cursor:none; }
+  .stage { position:fixed; inset:0; display:grid; place-items:center; }
+  .scene { position:relative; width:min(78vw, 44.3vh); aspect-ratio:493 / 690; }
+  .bolt { position:absolute; transform-origin:center; will-change:transform, filter;
+           animation:swell var(--cycle) cubic-bezier(.45,0,.25,1) infinite;
+           animation-delay:calc(var(--i) * var(--step)); }
+  /* one bolt at a time grows slowly, glows, then settles back; the loop repeats forever */
+  @keyframes swell {
+    0%   { transform:scale(1);    filter:brightness(1)    drop-shadow(0 0 0 rgba(255,40,60,0)); }
+    7%   { transform:scale(1.28); filter:brightness(1.35) drop-shadow(0 0 18px rgba(255,40,60,.95)) drop-shadow(0 0 40px rgba(40,70,255,.7)); }
+    14%  { transform:scale(1);    filter:brightness(1)    drop-shadow(0 0 0 rgba(255,40,60,0)); }
+    100% { transform:scale(1);    filter:brightness(1)    drop-shadow(0 0 0 rgba(255,40,60,0)); }
+  }
+  @media (prefers-reduced-motion: reduce) { .bolt { animation:none; } }
+</style>
+</head>
+<body>
+  <div class="stage">
+    <div class="scene">
+    <img class="bolt" src="bolts/bolt1.png" alt="" style="left:54.15822%;top:0%;width:27.99189%;height:42.89855%;--i:0">
+    <img class="bolt" src="bolts/bolt2.png" alt="" style="left:89.65517%;top:21.88406%;width:10.34483%;height:18.69565%;--i:1">
+    <img class="bolt" src="bolts/bolt3.png" alt="" style="left:0%;top:28.55072%;width:66.53144%;height:30.86957%;--i:2">
+    <img class="bolt" src="bolts/bolt4.png" alt="" style="left:54.15822%;top:30.86957%;width:16.02434%;height:19.56522%;--i:3">
+    <img class="bolt" src="bolts/bolt5.png" alt="" style="left:28.80325%;top:58.55072%;width:28.80325%;height:12.31884%;--i:4">
+    <img class="bolt" src="bolts/bolt6.png" alt="" style="left:8.11359%;top:71.44928%;width:55.37525%;height:14.78261%;--i:5">
+    <img class="bolt" src="bolts/bolt7.png" alt="" style="left:36.10548%;top:89.27536%;width:31.643%;height:10.72464%;--i:6">
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "AppVersion": "1.0.0.0",
+  "Title": "Electric Wallpaper",
+  "Thumbnail": "thumbnail.png",
+  "Preview": "thumbnail.png",
+  "Desc": "Slow-swelling red and blue lightning bolts, looping forever.",
+  "Author": "me",
+  "License": "MIT",
+  "Type": 1,
+  "FileName": "index.html"
+}
